@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ASMR Professional</string>
+    <string name="app_tagline">ခေါင်းစဉ်ရေးပါ၊ scene ရွေးပါ၊ video ထုတ်ပါ</string>
+    <string name="credit_footer">Powered by Salai Joseph Htang</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_prompts">Prompts</string>
+    <string name="tab_exports">Videos</string>
+    <string name="label_title">ခေါင်းစဉ် (Title)</string>
+    <string name="label_keywords">Keywords (comma ခြား)</string>
+    <string name="label_scene_count">Scene အရေအတွက် (1–25)</string>
+    <string name="label_scene_duration">Scene တစ်ခုကြာချိန် (1–10 s)</string>
+    <string name="label_resolution">Resolution</string>
+    <string name="label_fps">FPS</string>
+    <string name="label_aspect">ပုံစံ</string>
+    <string name="label_audio">အသံ</string>
+    <string name="label_custom_photos">ကိုယ်ပိုင်ပုံများ (မထည့်လည်းရ)</string>
+    <string name="btn_generate_video">Video ထုတ်မည်</string>
+    <string name="btn_copy_all">Prompts အားလုံး Copy</string>
+</resources>

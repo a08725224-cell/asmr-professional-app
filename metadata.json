@@ -1,0 +1,6 @@
+{
+  "name": "ASMR Professional",
+  "description": "Create cozy ASMR scene prompts, customize duration and aspect ratio, and export ambient videos with hand-painted visuals or your own photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
