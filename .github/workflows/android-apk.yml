@@ -10,8 +10,8 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17   
-          - name: Prepare debug keystore and google-services placeholder
+          java-version: 17
+      - name: Prepare debug keystore and google-services placeholder
         run: |
           mkdir -p app
           if [ ! -f "app/debug.keystore" ]; then
@@ -29,7 +29,6 @@ jobs:
           }
           EOF
           fi
-
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
       - name: Build Debug APK
@@ -39,3 +38,4 @@ jobs:
         with:
           name: asmr-debug-apk
           path: app/build/outputs/apk/debug/*.apk
+
